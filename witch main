@@ -1,0 +1,17 @@
+[33mcommit b15091262363eacce30283541f25a87fb5038370[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mbranch-a[m[33m)[m
+Author: iwashi <k23026rn@apps.kct.ac.jp>
+Date:   Tue Aug 19 16:29:56 2025 +0900
+
+    commit on branch-a
+
+[33mcommit ed188697210b932bbe03bd8f2b8d3413ef29dc27[m[33m ([m[1;32mmain[m[33m)[m
+Author: iwashi <k23026rn@apps.kct.ac.jp>
+Date:   Tue Aug 19 16:27:17 2025 +0900
+
+    second commit
+
+[33mcommit 6b47ded7efd79ffdda3621c87f985c435dff9fb0[m
+Author: iwashi <k23026rn@apps.kct.ac.jp>
+Date:   Tue Aug 19 16:23:06 2025 +0900
+
+    initial commit
